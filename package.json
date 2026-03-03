@@ -1,0 +1,19 @@
+{
+  "name": "openclaw-fighter",
+  "module": "src/fighter.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "fight": "bun run src/fighter.ts",
+    "fight:heuristic": "STRATEGY=heuristic bun run src/fighter.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0"
+  }
+}
